@@ -1,0 +1,15 @@
+pattern\AuctionManager.class
+pattern\Subject.class
+model\AuctionSession.class
+pattern\StandardAuctionManager.class
+model\Bidder.class
+Main.class
+pattern\Observer.class
+pattern\MinimumBidStrategy.class
+com\mycompany\mavenproject14\Mavenproject14.class
+pattern\BidValidationStrategy.class
+gui\PlaceBidForm.class
+model\Bid.class
+gui\LoginForm.class
+model\User.class
+model\Admin.class
